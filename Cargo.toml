@@ -1,0 +1,30 @@
+[package]
+name = "voxelcraft"
+version = "0.1.0"
+edition = "2021"
+authors = ["VoxelCraft Team"]
+description = "A 3D Minecraft clone in Rust"
+
+[lib]
+name = "voxelcraft"
+path = "src/lib.rs"
+
+[[bin]]
+name = "voxelcraft"
+path = "src/main.rs"
+
+[dependencies]
+bevy = "0.13"
+
+rand = "0.8"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+uuid = { version = "1.0", features = ["v4"] }
+chrono = "0.4"
+log = "0.4"
+env_logger = "0.11"
+directories = "5.0"
+
+[profile.release]
+opt-level = 3
+lto = true
